@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "multimedia-app",
+    "name": "Estudio Multimedia",
     "slug": "multimedia-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -32,10 +32,26 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Estudio Multimedia necesita la cámara para hacer fotos.",
+          "photosPermission": "Estudio Multimedia necesita la galería para elegir imágenes.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Estudio Multimedia necesita el micrófono para grabar notas de voz."
+        }
+      ],
+      "expo-asset",
+      "expo-video"
     ],
     "experiments": {
-      "typedRoutes": true,
+      "typedRoutes": false,
       "reactCompiler": true
     }
   }
