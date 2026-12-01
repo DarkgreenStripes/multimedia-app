@@ -21,6 +21,7 @@ const MODULOS = [
     sesion: 'S2',
   },
   {
+    href: '/audio',
     emoji: '🎙️',
     titulo: 'Audio',
     descripcion: 'Grabar, listar y reproducir notas de voz',

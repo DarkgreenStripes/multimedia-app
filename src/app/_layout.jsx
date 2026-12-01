@@ -35,6 +35,7 @@ export default function RootLayout() {
           name="procesar"
           options={{ title: 'Procesar', tabBarIcon: tabIcon('🧰') }}
         />
+        <Tabs.Screen name="audio" options={{ title: 'Audio', tabBarIcon: tabIcon('🎙️') }} />
       </Tabs>
     </MediaProvider>
   );
