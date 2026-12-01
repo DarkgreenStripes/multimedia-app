@@ -31,6 +31,10 @@ export default function RootLayout() {
           name="imagenes"
           options={{ title: 'Imágenes', tabBarIcon: tabIcon('🖼️') }}
         />
+        <Tabs.Screen
+          name="procesar"
+          options={{ title: 'Procesar', tabBarIcon: tabIcon('🧰') }}
+        />
       </Tabs>
     </MediaProvider>
   );

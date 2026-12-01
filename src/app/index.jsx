@@ -14,6 +14,7 @@ const MODULOS = [
     sesion: 'S1',
   },
   {
+    href: '/procesar',
     emoji: '🧰',
     titulo: 'Procesamiento',
     descripcion: 'Redimensionar, recortar y convertir formatos',

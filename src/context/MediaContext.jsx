@@ -9,6 +9,7 @@ const MediaContext = createContext(null);
 export function MediaProvider({ children }) {
   const [images, setImages] = useState([]);
   const [activeImageIndex, setActiveImageIndex] = useState(0);
+  const [results, setResults] = useState([]);
 
   const value = useMemo(
     () => ({
@@ -17,8 +18,10 @@ export function MediaProvider({ children }) {
       activeImageIndex,
       setActiveImageIndex,
       activeImage: images[activeImageIndex] ?? null,
+      results,
+      setResults,
     }),
-    [images, activeImageIndex],
+    [images, activeImageIndex, results],
   );
 
   return <MediaContext.Provider value={value}>{children}</MediaContext.Provider>;
