@@ -28,12 +28,14 @@ const MODULOS = [
     sesion: 'S3',
   },
   {
+    href: '/video',
     emoji: '🎬',
     titulo: 'Vídeo',
     descripcion: 'Local, remoto, HLS y controles propios',
     sesion: 'S4',
   },
   {
+    href: '/animacion',
     emoji: '✨',
     titulo: 'Animaciones',
     descripcion: 'Entrada con interpolación y bucle con limpieza',
