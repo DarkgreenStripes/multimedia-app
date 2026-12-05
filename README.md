@@ -182,10 +182,6 @@ Entorno emulador: Android Emulator `emulator-5554`, Expo Go, Android 14, Wi-Fi. 
 | Animación de entrada                             | ✅ Captura con imagen y estado «finalizada»              | ✅ | ✅                                               |
 | Bucle + limpieza                                 | ✅ Captura con bucle «en curso»; stop en consola         | ✅ | ✅                                               |
 
-**Dos conclusiones del laboratorio de formatos**
-
-1. Reducir la resolución de 1024 px a 400 px baja mucho más el tamaño que bajar la calidad de JPEG 0,8 a 0,4 (de 780 KB a 6–12 KB frente a 30–34 KB a 800 px): el número de píxeles pesa más que la compresión en una imagen con poco detalle.
-2. En esta imagen tan simple, a 400 px el JPEG 0,4 (6 KB) salió incluso más pequeño que el WebP 0,6 (12 KB); a 800 px WebP 0,6 (34 KB) y JPEG 0,8 (30 KB) quedaron muy cerca. Conviene comparar formatos **con la misma resolución y calidad** y no asumir que WebP siempre gana: PNG sin pérdida puede pesar más que el original redimensionado.
 
 ### 7.1 Auditoría de capturas frente a la rúbrica (CA a–h)
 
@@ -234,11 +230,3 @@ S3 · audio: grabación, notas y reproductor con estados (CA b, e, g)
 S4 · vídeo local/remoto/HLS y animaciones con limpieza (CA e, f, g)
 S5 · documentación, pruebas y capturas (CA a, h)
 ```
-
-## 11. Guion de defensa (3 minutos)
-
-1. Abrir **Imágenes** y explicar `abrirGaleria()` y la diferencia entre `canceled` y un permiso denegado.
-2. En **Procesar**, cambiar el formato de salida en directo (p. ej., WebP → PNG) y comparar KB.
-3. En **Audio**, grabar 3 s, detener y reproducir; enseñar el punto animado.
-4. En **Vídeo**, pulsar **Roto** para provocar el error 404 y pulsar **Reintentar**.
-5. En **Animar**, iniciar y detener el bucle; mostrar los mensajes de limpieza en la consola de Metro.
