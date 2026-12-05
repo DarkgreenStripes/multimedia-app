@@ -2,8 +2,6 @@
 
 Aplicación móvil **React Native + Expo SDK 58 en JavaScript** que integra imágenes, procesamiento de imágenes, audio, vídeo y animaciones. Práctica final individual del módulo 0489 (CFGS DAM, 2º curso).
 
-> Proyecto convertido deliberadamente a **JavaScript** (`.jsx`/`.js`, sin `tsconfig.json`), siguiendo el enunciado y los ejemplos del material de la unidad. El código de referencia es `UT3_RA3_Multimedia_ReactNative_Expo.pptx`; los requisitos son `UT3_Practica_Final_Estudi_Multimedia_Classroom.pdf`.
-
 ## 1. Entorno de desarrollo (CA a)
 
 | Entorno                                                                            | Qué es                                                                                                                                                                                                          | Cuándo se usa en esta práctica                                                                                                                                                     |
